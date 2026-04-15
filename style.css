@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0b0b0b;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: black;
+    border-bottom: 2px solid #8b0000;
+}
+
+.logo {
+    color: #ff2c2c;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.nav-btn {
+    background: #8b0000;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #000, #1a0000);
+}
+
+.hero h1 {
+    color: #ff2c2c;
+    font-size: 42px;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+/* SECTION */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+/* SERVICE CARD */
+.service-card {
+    background: #1a0000;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #8b0000;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background: #8b0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 1px solid #8b0000;
+}
+
+.btn:hover {
+    background: #ff2c2c;
+}
+
+/* FORM */
+.form-box {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #8b0000;
+    border: none;
+    color: white;
+}
+
+button:hover {
+    background: #ff2c2c;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: black;
+}
